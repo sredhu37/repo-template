@@ -9,7 +9,7 @@
 ## Definition of done
 A change is done only when all of these hold:
 1. Tests and linters pass, with real output shown.
-2. For a UI change: a demo video exists (`/demo` locally, CI uploads it on the pull request).
+2. For a UI change: a demo video exists (`/demo` locally, CI uploads it on the pull request), and the UI was checked against `docs/ai-slop-ban-list.md` with "N of 70 fired" reported.
 3. `ARCHITECTURE.md` is updated if structure changed. New terms go in `GLOSSARY.md`, hard decisions in `docs/adr/`.
 4. A handoff is written: what changed, what is verified, what is left (`/handoff`).
 
